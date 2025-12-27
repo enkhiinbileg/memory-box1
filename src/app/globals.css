@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --accent: #FFD700;
+  --card-bg: #f9f9f9;
+  --border: #e5e5e5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-montserrat);
+  --color-card: var(--card-bg);
+  --color-border: var(--border);
+}
+
+body {
+  background: #ffffff;
+  background: var(--background);
+  color: #000000;
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  opacity: 1;
+}
+
+/* Remove grain texture for clean look */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
